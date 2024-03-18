@@ -8,5 +8,5 @@ A loja da plataforma oferece uma quantidade abrangente de jogos, dos mais divers
 A plataforma aceita os mais variados tipos de pagamentos digitais: Paypal, boleto, cartão de crédito nacional e internacional e PIX.
 
 # Cliente
-1.Os clientes realizam o cadastro informando informações pessoais
+1. Os clientes realizam o cadastro informando informações pessoais
 -
