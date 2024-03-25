@@ -9,3 +9,5 @@
 - Os Desenvolvedores podem acessar a opção de upload de jogos, onde eles podem upar os jogos deles na steam, onde sera verificada a integridade e segurança do jogo em relação aos sistema operational
 - Após a verificação os desenvolvedores poderão precificar o jogo/software dele, e ou determinar sua data de lançamento
 - Os desenvolvedores na parte de upload poderão construir a pagina do jogo da loja, e lançar updates novos
+# Esteem
+- Os moderators verificam os jogos a eliminar possíveis danos ao dispositivo do Cliente.
