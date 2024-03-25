@@ -10,4 +10,8 @@
 - Após a verificação os desenvolvedores poderão precificar o jogo/software dele, e ou determinar sua data de lançamento
 - Os desenvolvedores na parte de upload poderão construir a pagina do jogo da loja, e lançar updates novos
 # Esteem
-- O Esteem verificam os jogos a eliminar possíveis danos ao dispositivo do Cliente.
+- A Esteem verificam os jogos a eliminar possíveis danos ao dispositivo do Cliente.
+- A Esteem valida a compra emitindo recibo.
+- A Esteem valida informação do Cliente.
+- A Esteem valida informação do Developer.
+- A Esteem oferese suporte ao Cliente e Developer.
