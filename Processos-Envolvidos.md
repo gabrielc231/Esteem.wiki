@@ -1,10 +1,10 @@
 ## Cadastro de usuário
 O usuário no processo de cadastro
-![Cadastro do cliente](./resources/cadastro_cliente_bpmn.png)
+![Cadastro do cliente](https://github.com/gabrielc231/Esteem/tree/main/resources/cadastro_cliente_bpmn.png)
 
 ## Cadastro de developer
 O developer no processo de cadastro
-![Cadastro do cliente](./resources/cadastro_developer_bpmn.png)
+![Cadastro do cliente](../tree/main/resources/cadastro_developer_bpmn.png)
 
 ## Compra e venda de jogos 
 O cliente no processo de fazer uma compra e desenvolvedor no processo de venda
