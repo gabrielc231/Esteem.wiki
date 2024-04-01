@@ -4,7 +4,7 @@
 - Os produtos das quais o cliente deseja comprar entra no carrinho antes de realizar a compra final.
 - Os clientes selecionam a forma de pagamento ao se realizar a compra.
 - Os Jogos e Softwares que o cliente comprou fica disponivel na sua biblioteca pessoal, onde ele pode baixar e jogar/inicializar jogos e softwares
-- Caso o cliente esteja insatisfeito com o produto comprado, ele podera pedir reembolso, do qual sera analisado perante certas condições para determinar se pode-se receber o reembolso ou não.
+- Caso o cliente esteja insatisfeito com o produto comprado, ele poderá pedir reembolso num prazo de duas semanas. Neste processo, será analisado certas condições para determinar se o cliente é elegível para receber o reembolso ou não.
 # Developer
 - Os Desenvolvedores podem acessar a opção de upload de jogos, onde eles podem colocar os jogos deles na steam. Será também verificada a integridade e segurança do jogo em relação aos sistema operational.
 - Após a verificação os desenvolvedores poderão precificar o jogo/software dele, e ou determinar sua data de lançamento.
@@ -14,4 +14,4 @@
 - A Esteem valida a compra emitindo recibo.
 - A Esteem valida informação do Cliente e Developer.
 - A Esteem armazena informação do Cliente e Developer.
-- A Esteem oferese suporte ao Cliente e Developer.
+- A Esteem oferece suporte ao Cliente e Developer.
