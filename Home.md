@@ -1,1 +1,1 @@
-![esteem logo](https://github.com/gabrielc231/Esteem/assets/142500547/c402d35a-a0ef-452f-98a0-d365169052bc)
+![esteem logo](https://github.com/gabrielc231/Esteem/blob/main/resources/Esteem%20new%20logo2.jpg)
