@@ -8,3 +8,8 @@ Tela da página da loja e acesso dos jogos
 
 ![image](https://github.com/gabrielc231/Esteem/assets/94245280/31357aa1-14d1-4561-aad4-5e9f8542f540)
 
+## Página do Developer
+tela onde o desenvolvedor uploada o jogo  
+
+![image](https://github.com/gabrielc231/Esteem/blob/main/resources/developer_page.png)
+![image](https://github.com/gabrielc231/Esteem/blob/main/resources/developer_page2.png)
