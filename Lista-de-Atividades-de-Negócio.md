@@ -17,3 +17,4 @@
 - A Esteem valida informação do Cliente e Developer.
 - A Esteem armazena informação do Cliente e Developer.
 - A Esteem oferece suporte ao Cliente e Developer.
+- A Esteem fornece dados estatisticos ao Developer.
