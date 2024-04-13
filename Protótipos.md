@@ -10,6 +10,10 @@ Tela da página da loja e acesso dos jogos
 
 ## Página do Developer
 
+tela Estatísticas e Jogos enviados
+
+![image](https://github.com/gabrielc231/Esteem/assets/94245280/5ab370b1-61b2-4786-9d9b-55de5b143afb)
+
 entrar/sair modo desenvolvedor
 
 ![image](https://github.com/gabrielc231/Esteem/assets/94245280/aeec3be4-0864-4201-9d2a-546840ac2ced)
