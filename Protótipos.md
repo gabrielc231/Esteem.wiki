@@ -10,9 +10,9 @@ Tela da página da loja e acesso dos jogos
 
 ## Página do Developer
 
-entrar/sair momodo desenvolvedor
+entrar/sair modo desenvolvedor
 
-![image](https://github.com/gabrielc231/Esteem/assets/94245280/23c7e556-a138-4a59-b0f8-6e0d4d8369aa)
+![image](https://github.com/gabrielc231/Esteem/assets/94245280/aeec3be4-0864-4201-9d2a-546840ac2ced)
 
 tela onde o desenvolvedor uploada o jogo  
 
