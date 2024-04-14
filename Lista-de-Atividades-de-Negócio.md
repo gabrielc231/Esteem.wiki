@@ -15,7 +15,7 @@
 # Esteem
 - A Esteem verificam os jogos a eliminar possíveis danos ao dispositivo do Cliente.
 - A Esteem valida a compra emitindo recibo.
-- A Esteem valida informação do Cliente e Developer.
-- A Esteem armazena informação do Cliente e Developer.
-- A Esteem oferece suporte ao Cliente e Developer.
+- A Esteem valida informação do Cliente.
+- A Esteem armazena informação do Cliente.
+- A Esteem oferece suporte ao Cliente.
 - A Esteem fornece dados estatisticos ao Developer.
