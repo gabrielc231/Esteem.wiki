@@ -21,8 +21,15 @@ Tela de entrar/sair modo desenvolvedor
 
 ![image](https://github.com/gabrielc231/Esteem/assets/94245280/aeec3be4-0864-4201-9d2a-546840ac2ced)
 
-Tela onde o desenvolvedor uploada o jogo  
+Tela onde o desenvolvedor uploada o jogo
+  
 ![image](https://github.com/gabrielc231/Esteem/blob/main/resources/developer_page_new_esteem.png)  
 ![image](https://github.com/gabrielc231/Esteem/blob/main/resources/developer_page_edit_esteem.png)  
 ![image](https://github.com/gabrielc231/Esteem/blob/main/resources/developer_page.png)
 ![image](https://github.com/gabrielc231/Esteem/blob/main/resources/developer_page2.png)
+
+## Reembolso
+
+Tela onde o cliente solicita o reembolso
+
+![Image](https://github.com/gabrielc231/Esteem/blob/main/resources/reembolso_esteem.png)
