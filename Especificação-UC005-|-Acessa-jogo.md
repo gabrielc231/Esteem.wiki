@@ -24,7 +24,7 @@ Não há fluxo alternativo.
 ## Fluxo de Exceção:
 ```
 3.1.1 A chave do produto é inválida.
-3.1.2 A Esteem informa ao Cliente que a chave do produto é inválida.   
 3.1.3 A Esteem não permite acesso a o jogo.
+3.1.2 A Esteem informa ao Cliente que a chave do produto é inválida.   
 3.1.4 A Esteem retorna o erro de código do produto inválido.
 ```
