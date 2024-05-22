@@ -1,4 +1,4 @@
-| ID <br> UC002 | Acessa jogo |
+| ID <br> UC003 | Acessa jogo |
 | :-: | :- |
 | Atores | Cliente |
 | Sumário | Acessa o jogo | 
