@@ -4,7 +4,6 @@
 | Sumário | Acessa o jogo | 
 | Pré-Condições | A Esteem analisa se a chave do produto, que neste caso é um jogo, é valida |
 | Pós-Condições | A Esteem permite o acesso ao jogo e o executa |
-| Fluxo Principal | 1. O cliente pede acesso ao jogo <br> 2. A Esteem verifica a chave do produto. <br> 3. A chave do produto é válida <br> 4. A Esteem executa o jogo. <br> 5. O cliente tem acesso ao jogo |
 
 ***
 
