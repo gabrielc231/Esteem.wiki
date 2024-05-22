@@ -1,4 +1,4 @@
-| ID <br> UC005 | Acessa jogo |
+| ID <br> UC006 | Acessa jogo |
 | :-: | :- |
 | Sumário | Acessa o jogo | 
 | Pré-Condições | O Cliente precisa ter acessado a biblioteca e precisa ter algum jogo comprado. |
