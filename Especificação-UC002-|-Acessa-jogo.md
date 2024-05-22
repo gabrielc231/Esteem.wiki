@@ -1,6 +1,5 @@
 | ID <br> UC003 | Acessa jogo |
 | :-: | :- |
-| Atores | Cliente |
 | Sumário | Acessa o jogo | 
 | Pré-Condições | A Esteem analisa se a chave do produto, que neste caso é um jogo, é valida |
 | Pós-Condições | A Esteem permite o acesso ao jogo e o executa |
